@@ -24,7 +24,7 @@ h11==0.16.0
     #   uvicorn
 httpcore==1.0.9
     # via httpx
-httpx==0.28.1
+httpx==0.29.0
     # via html-to-text (pyproject.toml)
 idna==3.20
     # via
