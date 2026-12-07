@@ -47,7 +47,7 @@ httpx==0.29.0
     # via
     #   -r -
     #   html-to-text (pyproject.toml)
-idna==3.20
+idna==3.21
     # via
     #   -r -
     #   anyio
